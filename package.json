@@ -1,0 +1,62 @@
+{
+  "name": "hlt-web-customer-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "testids": "node scripts/inject-data-testids.cjs",
+    "testids:check": "node scripts/inject-data-testids.cjs --check",
+    "testids:no-aria": "node scripts/inject-data-testids.cjs --no-aria",
+    "prebuild": "node scripts/inject-data-testids.cjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "biome check --write ./src",
+    "lint:ci": "biome check ./src",
+    "format": "biome format --write ./src",
+    "type-check": "tsc --noEmit",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx,json,css}": "biome check --write --no-errors-on-unmatched"
+  },
+  "dependencies": {
+    "@hlt/react-component-library": "^1.0.25",
+    "@hookform/resolvers": "^5.2.1",
+    "@tanstack/react-query": "^5.107.1",
+    "@tanstack/react-query-devtools": "^5.107.1",
+    "@wojtekmaj/react-daterange-picker": "^7.1.0",
+    "clsx": "^2.1.1",
+    "geist": "^1.4.2",
+    "graphql": "^16.8.1",
+    "graphql-request": "^7.4.0",
+    "lucide-react": "^0.562.0",
+    "next": "16.2.4",
+    "react": "19.2.5",
+    "react-calendar": "^6.0.1",
+    "react-dom": "19.2.5",
+    "react-hook-form": "^7.62.0",
+    "react-toastify": "^11.1.0",
+    "zod": "^4.1.5",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@babel/generator": "^7.28.0",
+    "@babel/parser": "^7.28.0",
+    "@babel/traverse": "^7.28.0",
+    "@babel/types": "^7.28.0",
+    "@biomejs/biome": "2.4.16",
+    "@tailwindcss/postcss": "^4",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3"
+  }
+}

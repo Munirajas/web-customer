@@ -1,0 +1,17 @@
+.profileWrapper {
+  position: absolute;
+  right: 0;
+  top: 30px;
+}
+
+.profileItem {
+  padding: 4px;
+}
+
+.headerWrapper {
+  border: 1px solid #ddd;
+}
+
+.cart {
+  fill: var(--color-text-primary-default);
+}
